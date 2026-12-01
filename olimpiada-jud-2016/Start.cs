@@ -21,6 +21,7 @@ namespace olimpiada_jud_2016
             Creare_Cont_Client creare_Cont_Client = new Creare_Cont_Client();
             Hide();
             creare_Cont_Client.ShowDialog();
+            Show();
         }
 
         private void Start_FormClosed(object sender, FormClosedEventArgs e)

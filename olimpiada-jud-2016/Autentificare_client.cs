@@ -1,11 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace olimpiada_jud_2016
@@ -17,21 +10,19 @@ namespace olimpiada_jud_2016
             InitializeComponent();
         }
 
-        private void Autentificare_client_FormClosed(object sender, FormClosedEventArgs e)
-        {
-            if (e.CloseReason == CloseReason.UserClosing)
-            {
-                Application.Exit();
-            }
-        }
-
+        
         private void btnIntra_Click(object sender, EventArgs e)
         {
             //txtEmail.Text txtParola.Text
+
             MessageBox.Show("Eroare autentificare!", "Autentificare", MessageBoxButtons.OK, MessageBoxIcon.Error);
             txtEmail.Text = string.Empty;
             txtParola.Text = string.Empty;
             txtEmail.Focus();
+
+            Optiuni optiuni = new Optiuni();
+            Hide();
+            optiuni.ShowDialog();
         }
 
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
@@ -42,6 +33,14 @@ namespace olimpiada_jud_2016
                 return true;
             }
             return base.ProcessCmdKey(ref msg, keyData);
+        }
+
+        private void Autentificare_client_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            if (e.CloseReason == CloseReason.UserClosing)
+            {
+                Application.Exit();
+            }
         }
     }
 }
