@@ -174,7 +174,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.SystemColors.ControlDark;
+            this.BackColor = System.Drawing.Color.Silver;
             this.ClientSize = new System.Drawing.Size(548, 531);
             this.Controls.Add(this.btnCreareCont);
             this.Controls.Add(this.txtEmail);
@@ -197,7 +197,6 @@
             this.Name = "Creare_Cont_Client";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Creare_Cont_Client";
-            this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.Creare_Cont_Client_FormClosed);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();

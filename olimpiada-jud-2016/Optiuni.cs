@@ -19,28 +19,29 @@ namespace olimpiada_jud_2016
 
         private void btnCalc_Click(object sender, EventArgs e)
         {
+            int suma = 0;
             if(!Int32.TryParse(txtVarsta.Text, out int val))
             {
                 MessageBox.Show("Varsta trebuie sa fie un numar!", "Avertisment", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);   
                 txtVarsta.Focus();
                 return;
             }
-
+            suma += val;
             if (!Int32.TryParse(txtInaltime.Text, out val))
             {
                 MessageBox.Show("Inaltimea trebuie sa fie un numar!", "Avertisment", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtInaltime.Focus();
                 return;
             }
-
+            suma += val;
             if (!Int32.TryParse(txtGreutate.Text, out val))
             {
                 MessageBox.Show("Greutatea trebuie sa fie un numar!", "Avertisment", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtGreutate.Focus();
                 return;
             }
-
-            int suma = Int32.Parse(txtVarsta.Text) + Int32.Parse(txtVarsta.Text) + Int32.Parse(txtVarsta.Text);
+            suma += val;
+            
             if (suma < 250)
             {
                 txtNecesar.Text = "1800";

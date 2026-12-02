@@ -15,7 +15,7 @@ namespace olimpiada_jud_2016
         {
             //txtEmail.Text txtParola.Text
 
-            MessageBox.Show("Eroare autentificare!", "Autentificare", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            MessageBox.Show("Eroare autentificare!", "Avertizare", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             txtEmail.Text = string.Empty;
             txtParola.Text = string.Empty;
             txtEmail.Focus();

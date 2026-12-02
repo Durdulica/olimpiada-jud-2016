@@ -17,14 +17,6 @@ namespace olimpiada_jud_2016
             InitializeComponent();
         }
 
-        private void Creare_Cont_Client_FormClosed(object sender, FormClosedEventArgs e)
-        {
-            if (e.CloseReason == CloseReason.UserClosing)
-            {
-                Application.Exit();
-            }
-        }
-
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
         {
             if (keyData == Keys.Escape)
@@ -70,13 +62,6 @@ namespace olimpiada_jud_2016
             {
                 MessageBox.Show("Campul parola nu poate fi gol!", "Eroare", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 txtParola.Focus();
-                return;
-            }
-
-            if (txtParola.Text == "")
-            {
-                MessageBox.Show("Campul confirmare parola nu poate fi gol!", "Eroare", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                txtParola2.Focus();
                 return;
             }
 
